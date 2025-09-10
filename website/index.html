@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buggy Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div id="auth-section">
+            <h1>Welcome to Buggy Site</h1>
+            <div class="forms-container">
+                <div id="login-form" class="form">
+                    <h2>Login</h2>
+                    <input type="text" id="login-username" placeholder="Username">
+                    <input type="password" id="login-password" placeholder="Password">
+                    <button onclick="login()">Login</button>
+                </div>
+                <div id="register-form" class="form">
+                    <h2>Register</h2>
+                    <input type="text" id="reg-username" placeholder="Username">
+                    <input type="password" id="reg-password" placeholder="Password">
+                    <button onclick="register()">Register</button>
+                </div>
+            </div>
+        </div>
+        <div id="workspace" class="hidden">
+            <header>
+                <h2>Welcome, <span id="user-display"></span></h2>
+                <button onclick="logout()">Logout</button>
+            </header>
+            <div class="workspace-content">
+                <div class="calendar-section">
+                    <h3>Calendar</h3>
+                    <div id="calendar">
+                        <input type="date" id="date-picker">
+                        <div id="click-counter" class="hidden">Clicks on 13: <span>0</span></div>
+                    </div>
+                </div>
+                <div class="note-section">
+                    <h3>Notes</h3>
+                    <textarea id="note-area" placeholder="Write your notes here..."></textarea>
+                    <button onclick="saveNote()">Save Note</button>
+                    <div id="notes-list"></div>
+                </div>
+                <div class="counter-section">
+                    <h3>Click Counter</h3>
+                    <button id="count-button">Click me!</button>
+                    <span id="click-count">0</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
